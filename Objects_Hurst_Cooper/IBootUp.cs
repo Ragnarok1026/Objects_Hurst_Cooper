@@ -6,6 +6,7 @@ using System.Threading.Tasks;
 
 namespace Objects_Hurst_Cooper
 {
+    // Interface defining a contract for booting up functionality
     internal interface IBootUp
     {
         bool IsOn { get; set; }
